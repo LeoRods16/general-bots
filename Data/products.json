@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Earbuds",
+    "category": "Audio",
+    "price": 1999,
+    "stock": 25,
+    "url": "/products/1"
+  },
+  {
+    "id": 2,
+    "name": "Over-Ear Headphones",
+    "category": "Audio",
+    "price": 3499,
+    "stock": 8,
+    "url": "/products/2"
+  },
+  {
+    "id": 3,
+    "name": "Bluetooth Speaker",
+    "category": "Audio",
+    "price": 1499,
+    "stock": 0,
+    "url": "/products/3"
+  },
+  {
+    "id": 4,
+    "name": "Running Shoes",
+    "category": "Footwear",
+    "price": 2799,
+    "stock": 14,
+    "url": "/products/4"
+  },
+  {
+    "id": 5,
+    "name": "Casual Sneakers",
+    "category": "Footwear",
+    "price": 1899,
+    "stock": 30,
+    "url": "/products/5"
+  },
+  {
+    "id": 6,
+    "name": "Cotton T-Shirt",
+    "category": "Clothing",
+    "price": 499,
+    "stock": 100,
+    "url": "/products/6"
+  },
+  {
+    "id": 7,
+    "name": "Denim Jacket",
+    "category": "Clothing",
+    "price": 2499,
+    "stock": 6,
+    "url": "/products/7"
+  },
+  {
+    "id": 8,
+    "name": "Smart Watch",
+    "category": "Wearables",
+    "price": 4999,
+    "stock": 12,
+    "url": "/products/8"
+  },
+  {
+    "id": 9,
+    "name": "Fitness Band",
+    "category": "Wearables",
+    "price": 1799,
+    "stock": 20,
+    "url": "/products/9"
+  },
+  {
+    "id": 10,
+    "name": "Laptop Backpack",
+    "category": "Bags",
+    "price": 1299,
+    "stock": 18,
+    "url": "/products/10"
+  }
+]
