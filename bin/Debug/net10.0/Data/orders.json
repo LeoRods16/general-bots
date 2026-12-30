@@ -1,0 +1,23 @@
+[
+  {
+    "id": "ORD-1001",
+    "email": "asha@example.com",
+    "status": "Shipped",
+    "eta": "Expected in 2-3 days",
+    "total": 3498
+  },
+  {
+    "id": "ORD-1002",
+    "email": "ravi@example.com",
+    "status": "Processing",
+    "eta": "Ships within 24 hours",
+    "total": 4999
+  },
+  {
+    "id": "ORD-1003",
+    "email": "meera@example.com",
+    "status": "Delivered",
+    "eta": "Delivered to your address",
+    "total": 1299
+  }
+]

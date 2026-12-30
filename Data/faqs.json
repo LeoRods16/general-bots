@@ -1,0 +1,60 @@
+[
+  {
+    "topic": "returns",
+    "keywords": [
+      "return",
+      "refund",
+      "exchange"
+    ],
+    "answer": "You can return unused items within 7 days of delivery. Refunds reach you in 5-7 business days."
+  },
+  {
+    "topic": "cancel",
+    "keywords": [
+      "cancel",
+      "cancellation"
+    ],
+    "answer": "Orders can be cancelled before they ship, from My Orders."
+  },
+  {
+    "topic": "shipping",
+    "keywords": [
+      "shipping",
+      "delivery",
+      "deliver",
+      "ship"
+    ],
+    "answer": "Shipping is free above ₹999, otherwise ₹79. Delivery takes 3-5 business days."
+  },
+  {
+    "topic": "payment",
+    "keywords": [
+      "payment",
+      "pay",
+      "upi",
+      "cod",
+      "card",
+      "emi"
+    ],
+    "answer": "We accept UPI, credit and debit cards, net banking and cash on delivery."
+  },
+  {
+    "topic": "warranty",
+    "keywords": [
+      "warranty",
+      "guarantee"
+    ],
+    "answer": "Electronics carry a 1-year manufacturer warranty."
+  },
+  {
+    "topic": "contact",
+    "keywords": [
+      "agent",
+      "human",
+      "support",
+      "contact",
+      "help"
+    ],
+    "answer": "Our team is available Mon-Sat, 9 AM-6 PM, at support@example.com."
+  }
+]
